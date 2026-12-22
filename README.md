@@ -1,0 +1,2 @@
+# ECOM08A-Analise_Campanha_Marketing
+O seguinte notebook tem o objetivo de classificar os dados de campanhas de marketing digital, utilizando diferentes modelos de machine learning. As classes representam o resultado da conversão de uma campanha, onde 1 indica que a conversão foi bem-sucedida (o cliente realizou a ação desejada, como uma compra ou inscrição), e 0 indica que a conversão não ocorreu.
