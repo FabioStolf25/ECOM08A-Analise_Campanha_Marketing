@@ -1,0 +1,9 @@
+mypy==1.18.2
+notebook==7.4.7 #junyper notebook
+ipykernel==7.1.0 # debug notebook
+matplotlib==3.10.7
+numpy==2.3.4
+pandas==2.3.3
+scikit-learn==1.7.2
+sqlalchemy
+seaborn
